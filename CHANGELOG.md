@@ -2,6 +2,10 @@
 
 [Keep a Changelog]
 
+## [0.11.5] - 2026-12-04
+
+-   Fix: Merge PRs from Adrian
+
 ## [0.11.4] - 2024-05-22
 
 -   Fix: Update deprecated JQuery syntax
@@ -239,7 +243,8 @@
 
 [semantic versioning]: https://semver.org/spec/v2.0.0.html
 [keep a changelog]: http://keepachangelog.com/en/1.0.0/
-[upcoming]: https://github.com/netcarver/ModuleReleaseNotes/compare/0.11.4...HEAD
+[upcoming]: https://github.com/netcarver/ModuleReleaseNotes/compare/0.11.5...HEAD
+[0.11.5]: https://github.com/netcarver/ModuleReleaseNotes/compare/0.11.4...0.11.5
 [0.11.4]: https://github.com/netcarver/ModuleReleaseNotes/compare/0.11.3...0.11.4
 [0.11.3]: https://github.com/netcarver/ModuleReleaseNotes/compare/0.11.2...0.11.3
 [0.11.2]: https://github.com/netcarver/ModuleReleaseNotes/compare/0.11.1...0.11.2
